@@ -1,0 +1,93 @@
+
+/* Experts Page */
+
+
+.expert-heading {
+    text-align: left;
+    padding: 10px 10px;
+    background: #225a93;
+    color: white;
+}
+
+.expert-heading h1 {
+    font-size: 38px;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+}
+.expert-heading p {
+    font-size: 20px;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+}
+
+.experts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 50px 20px;
+    background: #f4f7fb;
+}
+
+.expert-card {
+    background: rgb(211, 220, 244);
+    width: 280px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    /* border: 3px solid #100e12; */
+}
+
+.expert-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 30%;
+    object-fit: cover;
+    border: 3px solid #100e12;
+}
+
+.expert-card h2 {
+    color: #ea2222;
+}
+
+.expert-card h4 {
+    color: #0b0b0b;
+}
+
+.expert-card p {
+    color: #b22626;
+    line-height: 1.6;
+}
+
+.expert-card button {
+    background: #275584;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.expert-card button:hover {
+    background: #1865eb;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 600px) {
+    .experts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header {
+        flex-direction: column;
+    }
+}
