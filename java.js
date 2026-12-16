@@ -21,3 +21,21 @@ navLinks.forEach(link => {
     });
 });
 
+// footer ke liye
+
+Footer
+fetch("./footer.html")
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("footer").innerHTML = data;
+    })
+    .catch(error => console.log(error));
+
+// Header
+// fetch("header.html")
+//     .then(response => response.text())
+//     .then(data => {
+//         document.getElementById("header").innerHTML = data;
+//     })
+//     .catch(error => console.log(error));
+
