@@ -19,15 +19,35 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 }
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+#header header {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(3, 20, 59);
+    padding: 10px 2%; 
+}
+
+/* Body content ko header ke neeche rakhein */
+body {
+    padding-top: 85px;
+}
 
 /* Header */
 
 header {
-    display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 2%;
-    background: rgb(3, 20, 59);
+      
     position: sticky;
     top: 0;
     z-index: 100;
@@ -71,7 +91,7 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #f4f4f5;
+    color: #f5f5f7;
     font-weight: bold;
 }
 
@@ -85,7 +105,7 @@ nav a:hover {
     background:none;
     font-size: 25px;
     cursor: pointer;
-    color: rgb(251, 251, 251);
+    color: rgb(246, 245, 245);
     
 }
 
@@ -159,7 +179,7 @@ nav a:hover {
 padding: 10px;
 }
 .btn:hover {
-    background: #458df0;
+    background: #a4a5ed;
 }
 .btns {
     display: inline-block;
@@ -208,7 +228,7 @@ header {
         display: none;
         flex-direction: column;
         width: 100%;
-        background: #f1f3f3;
+        background: #f1f2f3;
         padding: 15px 0;
     }
 
@@ -221,6 +241,9 @@ header {
         width: 100%;
         text-align: center;
         color: #102b52;
+    }
+    #navbar a:hover {
+    color: #dadab5;
     }
 }
 /* Statistics */

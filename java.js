@@ -1,41 +1,44 @@
-const menuBtn = document.getElementById("menuBtn");
-const navbar = document.getElementById("navbar");
 
-menuBtn.addEventListener("click", function () {
-    navbar.classList.toggle("active");
+// Header Load
+fetch("/header.html")
+    .then(response => response.text())
+    .then(data => {
 
-    if (navbar.classList.contains("active")) {
-        menuBtn.innerHTML = "✕";
-    } else {
-        menuBtn.innerHTML = "☰";
-    }
-});
+        document.getElementById("header").innerHTML = data;
 
-// Menu link click hone par menu band ho jayega
-const navLinks = document.querySelectorAll("#navbar a");
+        // Menu Button
+        const menuBtn = document.getElementById("menuBtn");
+        const navbar = document.getElementById("navbar");
 
-navLinks.forEach(link => {
-    link.addEventListener("click", function () {
-        navbar.classList.remove("active");
-        menuBtn.innerHTML = "☰";
-    });
-});
+        menuBtn.addEventListener("click", function () {
 
-// footer ke liye
+            navbar.classList.toggle("active");
 
-Footer
-fetch("./footer.html")
+            if (navbar.classList.contains("active")) {
+                menuBtn.innerHTML = "✕";
+            } else {
+                menuBtn.innerHTML = "☰";
+            }
+        });
+
+        // Menu link click hone par menu band
+        const navLinks = document.querySelectorAll("#navbar a");
+
+        navLinks.forEach(link => {
+            link.addEventListener("click", function () {
+                navbar.classList.remove("active");
+                menuBtn.innerHTML = "☰";
+            });
+        });
+
+    })
+    .catch(error => console.log("Header Error:", error));
+
+
+// Footer Load
+fetch("/footer.html")
     .then(response => response.text())
     .then(data => {
         document.getElementById("footer").innerHTML = data;
     })
-    .catch(error => console.log(error));
-
-// Header
-// fetch("header.html")
-//     .then(response => response.text())
-//     .then(data => {
-//         document.getElementById("header").innerHTML = data;
-//     })
-//     .catch(error => console.log(error));
-
+    .catch(error => console.log("Footer Error:", error));
